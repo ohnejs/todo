@@ -7,7 +7,7 @@ export default defineConfig({
     // `key` names the environment variable that holds the API key, so the key itself stays in `.env`.
     model: 'claude',
     models: {
-      claude: { provider: 'anthropic', model: 'claude-opus-5-5', key: 'ANTHROPIC_API_KEY' },
+      claude: { provider: 'anthropic', model: 'claude-opus-5-6', key: 'ANTHROPIC_API_KEY' },
     },
     // The model sees no field values unless you list them here, so it reads these and nothing else.
     // See https://ohne.dev/docs/ai/assistant#what-reaches-the-model
